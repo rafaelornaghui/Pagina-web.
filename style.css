@@ -1,0 +1,56 @@
+
+body {
+    background-color: aliceblue;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+}
+/* Título principal */
+#titulo-principal {
+    color: rgba(233, 179, 1, 0.993);
+    font-size: 60px;
+    text-align: center;
+}
+/* Subtítulos */
+h2, h3 {
+    color: red;
+    margin-top: 40px;
+}
+/* Imagem com classe */
+.poster {
+    display: block;
+    margin: 20px auto;
+    border: 3px solid #ff0202;
+    border-radius: 10px;
+    width: 900px;
+}
+/* Imagem com classe */
+.poster1 {
+    margin: 20px auto;
+    border: 3px solid #ff0202;
+    border-radius: 10px;
+    width: 500px;
+}
+/* Imagem com classe */
+.poster2 {
+    margin: 20px auto;
+    border: 3px solid #ff0202;
+    border-radius: 10px;
+    width: 500px;
+}
+/* Link */
+a {
+    color: #ff02dd;
+    text-decoration: none;
+}
+a :hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: black;
+    color: aliceblue;
+    text-align: center;
+    padding: 10px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
